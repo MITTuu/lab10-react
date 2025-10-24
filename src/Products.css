@@ -1,0 +1,219 @@
+/* Products - Plano básico mejorado (más legible y espacioso) */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.products-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.products-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.products-title {
+  font-size: 28px;
+  color: black;
+  margin-bottom: 5px;
+}
+
+/* Controls */
+.products-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.control-label {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.control-select {
+  padding: 8px 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.product-card:hover {
+  background: #f7f7f7;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.card-sku, .card-price {
+  font-size: 15px;
+  color: #333;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 0;
+}
+
+.page-button {
+  padding: 8px 14px;
+  border: 1px solid #333;
+  background: #eee;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.page-button.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error & Empty */
+.error-box {
+  background-color: #fee;
+  border: 1px solid #f00;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.retry-button {
+  padding: 7px 10px;
+  border: 1px solid #f00;
+  background: #f88;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 25px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  border: 1px solid #aaa;
+  width: 90%;
+  max-width: 650px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.toggle-button, .close-button {
+  padding: 6px 10px;
+  border: 1px solid #888;
+  background: #eee;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.modal-content {
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.product-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-row {
+  background: #f6f6f6;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.raw-data {
+  background: #f9f9f9;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 14px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .products-container {
+    padding: 15px;
+  }
+}
